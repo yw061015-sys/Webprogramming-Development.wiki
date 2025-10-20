@@ -111,10 +111,10 @@
 <div class="_tableContainer_1rjym_1"><div tabindex="-1" class="group _tableWrapper_1rjym_13 flex w-fit flex-col-reverse">
 주차 | 주요 작업 내용
 -- | --
-9~10주차 | HTML 구조 설계 (메인, 작성 페이지) 및 기본 CSS 적용
-11~12주차 | JavaScript를 이용한 리뷰 등록 및 목록 표시 기능 구현
-13~14주차 | 검색, 정렬 기능 추가 및 반응형 디자인 적용
-15주차 | 전체 기능 테스트, 디자인 보완, 최종 발표 준비
+<p data-start="429" data-end="444">9~10주차 | HTML 구조 설계 (메인, 작성 페이지) 및 기본 CSS 적용
+<p data-start="429" data-end="444">11~12주차 | JavaScript를 이용한 리뷰 등록 및 목록 표시 기능 구현
+<p data-start="429" data-end="444">13~14주차 | 검색, 정렬 기능 추가 및 반응형 디자인 적용
+<p data-start="429" data-end="444">15주차 | 전체 기능 테스트, 디자인 보완, 최종 발표 준비
 
 </div></div><!--EndFragment-->
 </body>
