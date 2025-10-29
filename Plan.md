@@ -81,41 +81,38 @@
 <h3 data-start="1125" data-end="1142"><strong data-start="1129" data-end="1142">와이어프레임 개요</strong></h3>
 <ul data-start="1144" data-end="1251">
 <li data-start="1144" data-end="1177">
-<p data-start="1146" data-end="1177"><strong data-start="1146" data-end="1153">상단:</strong> 로고, 검색창, “리뷰 작성하기” 버튼</p>
-</li>
-<li data-start="1178" data-end="1219">
-<p data-start="1180" data-end="1219"><strong data-start="1180" data-end="1187">중앙:</strong> 리뷰 카드 리스트 (게임명, 평점, 요약 정보 표시)</p>
-</li>
-<li data-start="1220" data-end="1251">
-<p data-start="1222" data-end="1251"><strong data-start="1222" data-end="1229">하단:</strong> 페이지네이션 또는 “맨 위로” 버튼</p>
-</li>
-</ul>
-<p data-start="1253" data-end="1268"><strong data-start="1253" data-end="1266">네비게이션 구조:</strong></p>
-<blockquote data-start="1269" data-end="1301">
-<p data-start="1271" data-end="1301">홈 → 리뷰 목록 → 리뷰 작성 → 리뷰 상세 보기</p>
+<html>
+<body>
+<!--StartFragment--><h2 data-start="142" data-end="159">💡 개선 및 구체화 제안</h2>
+<h3 data-start="161" data-end="182">1. <strong data-start="168" data-end="182">프로젝트 개요 보강</strong></h3>
+<p data-start="183" data-end="255"><strong data-start="183" data-end="190">현재:</strong> 목적과 대상이 명확하지만, 차별점이 살짝 부족함.<br data-start="218" data-end="221">
+<strong data-start="221" data-end="228">제안:</strong> “GameLog”만의 개성을 한 줄 추가하세요.</p>
+<blockquote data-start="256" data-end="317">
+<p data-start="258" data-end="317">예: “단순한 리뷰 사이트를 넘어, 나와 비슷한 취향의 게이머를 발견할 수 있는 커뮤니티형 리뷰 플랫폼.”</p>
 </blockquote>
-<p data-start="1303" data-end="1320"><strong data-start="1303" data-end="1318">주요 컴포넌트 배치:</strong></p>
-<ul data-start="1321" data-end="1393">
-<li data-start="1321" data-end="1342">
-<p data-start="1323" data-end="1342"><strong data-start="1323" data-end="1330">상단:</strong> 메뉴바 및 검색창</p>
-</li>
-<li data-start="1343" data-end="1363">
-<p data-start="1345" data-end="1363"><strong data-start="1345" data-end="1352">중앙:</strong> 리뷰 목록 영역</p>
-</li>
-<li data-start="1364" data-end="1393">
-<p data-start="1366" data-end="1393"><strong data-start="1366" data-end="1373">하단:</strong> 작성 버튼 및 페이지 이동 버튼</p>
-</li>
-</ul>
-<hr data-start="1395" data-end="1398">
-<h2 data-start="1400" data-end="1416">🗓️ <strong data-start="1407" data-end="1416">개발 일정</strong></h2>
+<hr data-start="319" data-end="322">
+<h3 data-start="324" data-end="344">2. <strong data-start="331" data-end="344">주요 기능 세부화</strong></h3>
 <div class="_tableContainer_1rjym_1"><div tabindex="-1" class="group _tableWrapper_1rjym_13 flex w-fit flex-col-reverse">
-주차 | 주요 작업 내용
--- | --
-<p data-start="429" data-end="444">9~10주차 | HTML 구조 설계 (메인, 작성 페이지) 및 기본 CSS 적용
-<p data-start="429" data-end="444">11~12주차 | JavaScript를 이용한 리뷰 등록 및 목록 표시 기능 구현
-<p data-start="429" data-end="444">13~14주차 | 검색, 정렬 기능 추가 및 반응형 디자인 적용
-<p data-start="429" data-end="444">15주차 | 전체 기능 테스트, 디자인 보완, 최종 발표 준비
+기능 | 설명 | 구현 포인트
+-- | -- | --
+리뷰 작성 | 게임명, 평점(1~5), 후기 내용 입력 | localStorage 사용 or JSON 파일 형태의 임시 데이터
+리뷰 목록 보기 | 등록된 리뷰를 카드 형태로 표시 | 최신순 / 평점순 정렬 지원
+리뷰 검색 | 게임명, 작성자명 기준 검색 | 실시간 필터링 기능
+평점 정렬 | 오름차순/내림차순 버튼 | JS sort() 활용
+반응형 디자인 | 모바일, 태블릿, PC 대응 | CSS Grid + Flexbox + 미디어쿼리
+(선택) 좋아요/댓글 | 사용자 반응 기능 | 추후 확장 고려
 
-</div></div><!--EndFragment-->
+</div></div>
+<hr data-start="1881" data-end="1884">
+<h3 data-start="1886" data-end="1910">6. <strong data-start="1893" data-end="1910">디자인 포인트 제안 🎨</strong></h3>
+<ul data-start="1911" data-end="2017">
+<li data-start="1911" data-end="1942">
+<p data-start="1913" data-end="1942">색상 테마: 다크 모드 기반 (게이머 감성 강조)</p>
+</li>
+<li data-start="1943" data-end="1983">
+<p data-start="1945" data-end="1983">폰트: <code data-start="1949" data-end="1959">Orbitron</code>, <code data-start="1961" data-end="1975">Noto Sans KR</code> 조합 추천</p>
+</li>
+<li data-start="1984" data-end="2017">
+<p data-start="1986" data-end="2017">카드 스타일: hover 시 확대 효과로 역동감 부여</p></li></ul><!--EndFragment-->
 </body>
 </html>
